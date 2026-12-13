@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+app/downloads/
+run.log
+*.log
+.DS_Store
+app/musicdl_outputs/

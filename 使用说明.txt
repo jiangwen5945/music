@@ -1,0 +1,32 @@
+musicdl Web 播放器（Soundtrack · 声轨）使用说明
+====================================================
+
+▶ 启动
+  双击本文件夹里的「启动音乐播放器.command」
+  浏览器会自动打开 http://127.0.0.1:8899
+  如果弹窗问是否允许网络连接，选「允许」
+  （第一次双击若被拦，右键 → 打开）
+
+■ 停止
+  关掉那个黑色的终端窗口，或者在里面按 Ctrl + C
+
+● 端口
+  固定用 8899。不要改成 5000，macOS 的 AirPlay 接收会占用 5000。
+
+● 搜索结果
+  默认开启咪咕音乐，界面顶部可自行打开网易云、酷我、QQ 音乐。
+
+● 下载位置
+  app/downloads/<平台>/ ，例如 app/downloads/Migu/
+
+● 依赖说明
+  所有 Python 依赖装在 .venv 里，不影响系统 Python。
+  重新安装依赖：.venv/bin/pip install -r app/requirements.txt
+
+● 已做的兼容修改
+  app/app.py 的 _safe_search 增加了 musicdl 2.14+ 的兼容调用
+  （新版去掉了 progress_id 参数，不兼容会一直显示 0 个结果）。
+
+● 说明
+  仅限学习研究，请尊重各音乐平台版权与使用条款。
+  项目地址：https://github.com/CharlesPikachu/musicdl
